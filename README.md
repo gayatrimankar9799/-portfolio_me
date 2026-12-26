@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # -portfolio_me
 Gayatri Mankar | Portfolio Website
 
@@ -69,3 +70,37 @@ GitHub: TODO: add URL
 License
 
 This project is for personal portfolio use. All content belongs to Gayatri Mankar.
+=======
+# Gayatri Mankar — Personal Portfolio Website
+
+A clean, responsive personal portfolio website built with HTML, CSS, and JavaScript.
+
+## Folder Structure
+
+- `index.html` — Main portfolio page (Home, About Me, Education, Technical Skills, Work Experience, Projects, Certifications & Achievements, Blog, Contact)
+- `blog.html` — Detailed article view page for reading full blog posts (`blog.html?id=<post-id>`)
+- `css/styles.css` — Responsive styles, light/dark theme variables, and animations
+- `js/main.js` — Navigation, theme switcher, project filters, scroll reveal, and contact form helper
+- `js/blog-data.js` — Centralized blog posts list (edit this file to add, edit, or remove posts)
+- `js/blog.js` — Renders blog cards on `index.html` and full articles on `blog.html`
+- `assets/images/profile.png` — Profile picture used in the Home section
+- `assets/images/blog/` — Folder for featured blog images
+- `assets/resume/Gayatri_Mankar_Resume.pdf` — Resume file served by the Download Resume button
+
+## Running Locally
+
+From `c:\Users\gmank\OneDrive\Desktop\mywebsite`, run:
+
+```powershell
+py -m http.server 8000
+```
+
+Then open `http://localhost:8000` in your browser.
+
+## Adding or Editing Blog Posts
+
+1. Open `js/blog-data.js`.
+2. Add an entry inside `window.BLOG_POSTS = [ ... ]` following the documented example template.
+3. Optional: place featured images inside `assets/images/blog/` and reference them as `assets/images/blog/your-image.jpg`.
+4. To show the "Coming Soon" state again, set `window.BLOG_POSTS = [];`.
+>>>>>>> 3cdbc80 (First commit: portfolio website)

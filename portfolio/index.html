@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gayatri Mankar | Technical Professional</title>
+  <meta
+    name="description"
+    content="Gayatri Mankar is a technical professional in Pune who builds web applications, backend systems, and data-driven dashboards with Java, Python, and cloud/DevOps tools."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#home">Skip to content</a>
+
+  <!-- Site navigation. Links match the nine section ids below. -->
+  <header class="site-header" id="site-header">
+    <div class="wrap nav-bar">
+      <a class="brand" href="#home">Gayatri Mankar</a>
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+        aria-label="Open menu"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="nav-menu" id="nav-menu" aria-label="Primary">
+        <a class="nav-link" href="#home">Home</a>
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#education">Education</a>
+        <a class="nav-link" href="#skills">Skills</a>
+        <a class="nav-link" href="#experience">Experience</a>
+        <a class="nav-link" href="#projects">Projects</a>
+        <a class="nav-link" href="#certifications">Certifications</a>
+        <a class="nav-link" href="#blog">Blog</a>
+        <a class="nav-link" href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HOME -->
+    <section class="hero" id="home">
+      <!-- Soft corner shapes. They do not move. -->
+      <div class="blob blob-terra" aria-hidden="true"></div>
+      <div class="blob blob-sage" aria-hidden="true"></div>
+
+      <div class="wrap hero-inner">
+        <!--
+          Video banner. If assets/videos/me.mp4 is missing, main.js adds
+          .is-fallback and the cream shapes below are shown instead.
+        -->
+        <div class="hero-media" id="hero-media">
+          <video
+            class="hero-video"
+            id="hero-video"
+            autoplay
+            muted
+            loop
+            playsinline
+            poster="assets/images/profile.jpg"
+          >
+            <source src="assets/videos/me.mp4" type="video/mp4" />
+          </video>
+          <div class="hero-fallback" aria-hidden="true">
+            <span class="fallback-shape fallback-shape-terra"></span>
+            <span class="fallback-shape fallback-shape-sage"></span>
+          </div>
+          <div class="hero-video-fade"></div>
+        </div>
+
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="section-label">
+              <svg class="leaf" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.5 19.5C6 13 10 6.5 19.5 4.5c-2.2 6.2-6.4 11.2-15 15z" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M5 19c4.2-2.2 8-6.2 11.2-11.2" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/></svg>
+              Pune, Maharashtra, India
+            </p>
+            <h1 class="hero-title">
+              Gayatri
+              <span class="name-mark">Mankar
+                <svg class="name-underline" viewBox="0 0 200 16" aria-hidden="true" focusable="false">
+                  <path d="M2 10 C 28 3, 46 14, 78 8 S 128 15, 158 6 S 184 5, 198 9" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+                </svg>
+              </span>
+            </h1>
+            <p class="hero-subtitle">Technical Professional | Software Development, Data Analytics &amp; DevOps</p>
+            <p class="hero-intro">Hi, I'm Gayatri Mankar. I build reliable web applications, backend systems, and data-driven dashboards, with hands-on experience in Java, Python, and cloud/DevOps tools.</p>
+            <p class="eyebrow">Open to entry-level roles</p>
+            <div class="hero-actions">
+              <!-- Resume file copied from gayatrimankar(new).pdf. A .docx was not in the source folder. -->
+              <a class="btn btn-fill" href="assets/resume/Gayatri_Mankar_Resume.pdf" download="Gayatri_Mankar_Resume.pdf">Download Resume</a>
+              <a class="btn btn-outline" href="#contact">Contact Me</a>
+            </div>
+          </div>
+
+          <aside class="profile-card">
+            <!-- <img
+              class="profile-photo"
+              src="assets/images/profile.jpg"
+              alt="Portrait of Gayatri Mankar"
+              width="704"
+              height="943"
+            /> -->
+            <div class="profile-card-body">
+              <p class="eyebrow">Professional Summary</p>
+              <p>
+Entry-level Software Engineer with hands-on experience in full-stack Java development, Python data analytics, and cloud/DevOps workflows 
+(AWS, Docker, Jenkins CI/CD). Skilled in Java, Python, C, C++, SQL, REST APIs, Git/GitHub, and Agile software development and testing. 
+Experienced building web applications, backend systems, and data-driven dashboards, with a strong foundation in problem-solving, debugging, 
+and cross-team collaboration.Technology professional with hands-on experience in full-stack Java development, Python data analytics, and cloud/DevOps workflows (AWS, Docker, Jenkins CI/CD). Skilled in Java, Python, C, C++, SQL, REST APIs, Git/GitHub, and Agile software development and testing. Experienced building web applications, backend systems, and data-driven dashboards.</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+     <!-- <section id="about" class="section section-about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">
+            <svg class="leaf-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"></path>
+              <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"></path>
+            </svg>
+            Profile
+          </span>
+          <h2 class="section-title">About Me</h2>
+          <p class="section-subtitle">
+            Building reliable software backends, interactive applications, and insightful analytics workflows.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <article class="card about-summary-card reveal">
+            <h3>Professional Summary</h3>
+            <p>
+              Technical Professional with hands-on experience in full-stack Java development,
+              Python data analytics, and cloud/DevOps workflows (AWS, Docker, Jenkins CI/CD).
+            </p>
+            <p>
+              Skilled in Java, Python, C, C++, SQL, REST APIs, Git/GitHub, and Agile software development
+              and testing. Experienced building web applications, backend systems, and data-driven dashboards,
+              with a strong foundation in problem-solving, debugging, and cross-team collaboration.
+            </p>
+
+            <div class="about-meta">
+              <div class="meta-item">
+                <span class="meta-label">Location</span>
+                <span class="meta-value">Pune, Maharashtra, India</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-label">Languages</span>
+                <span class="meta-value">English, Hindi, Marathi</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-label">Degree</span>
+                <span class="meta-value">B.E. Computer Engineering (2026)</span>
+              </div>
+            </div>
+          </article>
+
+          <div class="attributes-stack">
+            <article class="card attribute-card reveal">
+              <div class="icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path>
+                  <line x1="12" y1="17" x2="12.01" y2="17"></line>
+                </svg>
+              </div>
+              <div>
+                <h4>Problem Solver</h4>
+                <p>Breaks down real-world problems into working solutions (attendance systems, portfolio websites, 3D apps).</p>
+              </div>
+            </article>
+
+            <article class="card attribute-card reveal">
+              <div class="icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline>
+                  <polyline points="17 6 23 6 23 12"></polyline>
+                </svg>
+              </div>
+              <div>
+                <h4>Continuous Learner</h4>
+                <p>Quickly picks up new tools (AWS, DevOps, modern frameworks) through hands-on project work.</p>
+              </div>
+            </article>
+
+            <article class="card attribute-card reveal">
+              <div class="icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="9" cy="7" r="4"></circle>
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                </svg>
+              </div>
+              <div>
+                <h4>Team Collaboration</h4>
+                <p>Worked within internship dev teams, improving coordination and communication.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section> -->
+    <section class="section" id="about">
+      <div class="wrap">
+        <p class="section-label">
+          <svg class="leaf" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.5 19.5C6 13 10 6.5 19.5 4.5c-2.2 6.2-6.4 11.2-15 15z" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M5 19c4.2-2.2 8-6.2 11.2-11.2" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/></svg>
+          About
+        </p>
+        <h2>About Me</h2>
+        <p class="lead">Building reliable software backends, interactive applications, and insightful analytics workflows.</p>
+        <div class="card-grid">
+          <article class="card reveal">
+            <h3>Problem Solver</h3>
+            <p>Breaks down real-world problems into working solutions (attendance systems, portfolio websites, 3D apps).</p>
+          </article>
+          <article class="card reveal">
+            <h3>Continuous Learner</h3>
+            <p>Quickly picks up new tools (AWS, DevOps, modern frameworks) through hands-on project work.</p>
+          </article>
+          <article class="card reveal">
+            <h3>Team Collaboration</h3>
+            <p>Worked within internship dev teams, improving coordination and communication.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section" id="education">
+      <div class="wrap">
+        <p class="section-label">
+          <svg class="leaf" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.5 19.5C6 13 10 6.5 19.5 4.5c-2.2 6.2-6.4 11.2-15 15z" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M5 19c4.2-2.2 8-6.2 11.2-11.2" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/></svg>
+          Education
+        </p>
+        <h2>Education</h2>
+        <article class="card education-card reveal">
+          <p class="dates">2026</p>
+          <h3>Bachelor of Engineering, Computer Engineering</h3>
+          <p>Savitribai Phule Pune University, Pune, India</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section" id="skills">
+      <div class="wrap">
+        <p class="section-label">
+          <svg class="leaf" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.5 19.5C6 13 10 6.5 19.5 4.5c-2.2 6.2-6.4 11.2-15 15z" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M5 19c4.2-2.2 8-6.2 11.2-11.2" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/></svg>
+          Skills
+        </p>
+        <h2>Technical Skills</h2>
+        <div class="card-grid">
+          <article class="card reveal">
+            <h3>Languages</h3>
+            <ul class="tags">
+              <li>Java</li>
+              <li>Python</li>
+              <li>C</li>
+              <li>C++</li>
+              <li>JavaScript</li>
+              <li>TypeScript</li>
+              <li>SQL</li>
+              <li>OOP</li>
+              <li>Data Structures</li>
+            </ul>
+          </article>
+          <article class="card reveal">
+            <h3>Cloud &amp; DevOps</h3>
+            <ul class="tags">
+              <li>AWS (basics)</li>
+              <li>Docker</li>
+              <li>Jenkins</li>
+              <li>CI/CD Pipelines</li>
+              <li>REST APIs</li>
+              <li>Git</li>
+              <li>GitHub</li>
+            </ul>
+          </article>
+          <article class="card reveal">
+            <h3>Web &amp; Frameworks</h3>
+            <ul class="tags">
+              <li>Spring Boot</li>
+              <li>Hibernate</li>
+              <li>HTML5</li>
+              <li>CSS</li>
+              <li>AngularJS</li>
+            </ul>
+          </article>
+          <article class="card reveal">
+            <h3>Data &amp; Machine Learning</h3>
+            <ul class="tags">
+              <li>Machine Learning</li>
+              <li>EDA</li>
+              <li>Pandas/NumPy</li>
+              <li>Jupyter Notebook</li>
+              <li>Anaconda</li>
+              <li>Power BI</li>
+              <li>Data Visualization</li>
+            </ul>
+          </article>
+          <article class="card reveal">
+            <h3>Databases</h3>
+            <ul class="tags">
+              <li>MySQL</li>
+              <li>Firebase</li>
+            </ul>
+          </article>
+          <article class="card reveal">
+            <h3>Mobile &amp; Other Tools</h3>
+            <ul class="tags">
+              <li>Flutter</li>
+              <li>Android Studio</li>
+              <li>Unity Real-Time Engine</li>
+            </ul>
+          </article>
+          <article class="card reveal">
+            <h3>Testing &amp; Methodology</h3>
+            <ul class="tags">
+              <li>Manual &amp; Automated Testing</li>
+              <li>Agile</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section" id="experience">
+      <div class="wrap">
+        <p class="section-label">
+          <svg class="leaf" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.5 19.5C6 13 10 6.5 19.5 4.5c-2.2 6.2-6.4 11.2-15 15z" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M5 19c4.2-2.2 8-6.2 11.2-11.2" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/></svg>
+          Experience
+        </p>
+        <h2>Work Experience</h2>
+        <ol class="timeline">
+          <li class="card timeline-card reveal">
+            <h3>Full Stack Java Intern</h3>
+            <p class="meta-row"><span>First Bit Solutions, Pune</span><span class="dates">Jul 2025 – Mar 2026</span></p>
+            <ul>
+              <li>Contributed to software development and testing with Java, Spring Boot, Hibernate, and MySQL in an Agile team.</li>
+              <li>Assisted with backend development, REST API and database integration, and performance optimization.</li>
+              <li>Debugged issues using Git.</li>
+            </ul>
+          </li>
+          <li class="card timeline-card reveal">
+            <h3>Python Data Analyst Intern</h3>
+            <p class="meta-row"><span>Satish IT Services Pvt. Ltd., Pune</span><span class="dates">Mar 2026 – Sep 2026</span></p>
+            <ul>
+              <li>Performed EDA on a retail dataset using Jupyter Notebook and Anaconda.</li>
+              <li>Used Git for version control.</li>
+              <li>Containerized and deployed the analysis workflow with Docker as part of the DevOps process.</li>
+            </ul>
+          </li>
+          <li class="card timeline-card reveal">
+            <h3>Python Data Analyst Intern</h3>
+            <p class="meta-row"><span>Sumago Infotech Pvt. Ltd., Pune</span><span class="dates">Dec 2024 – Feb 2025</span></p>
+            <ul>
+              <li>Built an Olympic analytics dashboard using Python, SQL, Power BI, and EDA.</li>
+              <li>Worked on real-world data handling with Python, SQL, and relational databases.</li>
+            </ul>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="wrap">
+        <p class="section-label">
+          <svg class="leaf" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.5 19.5C6 13 10 6.5 19.5 4.5c-2.2 6.2-6.4 11.2-15 15z" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M5 19c4.2-2.2 8-6.2 11.2-11.2" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/></svg>
+          Projects
+        </p>
+        <h2>Projects</h2>
+        <div class="card-grid">
+          <article class="card reveal">
+            <h3>Virtual Herbal Garden</h3>
+            <p>Interactive 3D application in Unity with zoom, rotation, and object interaction. Optimized and modularized 3D assets for performance.</p>
+            <ul class="tags">
+              <li>3D Application</li>
+              <li>Unity</li>
+            </ul>
+          </article>
+          <article class="card reveal">
+            <h3>Hotel Management System</h3>
+            <p>Web system to automate booking and service operations, with a structured UI and database backend.</p>
+            <ul class="tags">
+              <li>Web Application</li>
+            </ul>
+          </article>
+          <article class="card reveal">
+            <h3>Olympic Dashboard</h3>
+            <p>Team-built Python data cleaning scripts, with EDA on raw, unstructured data before Power BI visualization.</p>
+            <ul class="tags">
+              <li>Python</li>
+              <li>Power BI</li>
+            </ul>
+          </article>
+          <article class="card reveal">
+            <h3>Retail Dashboard</h3>
+            <p>Team-built Python data cleaning scripts for a retail analytics workflow, using EDA to prepare raw data for Power BI dashboards.</p>
+            <ul class="tags">
+              <li>Python</li>
+              <li>Power BI</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section class="section" id="certifications">
+      <div class="wrap">
+        <p class="section-label">
+          <svg class="leaf" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.5 19.5C6 13 10 6.5 19.5 4.5c-2.2 6.2-6.4 11.2-15 15z" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M5 19c4.2-2.2 8-6.2 11.2-11.2" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/></svg>
+          Certifications
+        </p>
+        <h2>Certifications and Achievements</h2>
+        <div class="card-grid">
+          <article class="card reveal">
+            <p class="dates">2025</p>
+            <h3>Designer Coder Award</h3>
+            <p>Recognition for technical design and coding excellence.</p>
+          </article>
+          <article class="card reveal">
+            <p class="dates">2025</p>
+            <h3>Avishkar Participation</h3>
+            <p>Participation in the Avishkar research and innovation competition.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- BLOG
+      Cards are filled by js/blog.js from assets/blog/posts.json.
+      Add or remove posts in that file only.
+    -->
+    <section class="section" id="blog">
+      <div class="wrap">
+        <p class="section-label">
+          <svg class="leaf" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.5 19.5C6 13 10 6.5 19.5 4.5c-2.2 6.2-6.4 11.2-15 15z" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M5 19c4.2-2.2 8-6.2 11.2-11.2" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/></svg>
+          Blog
+        </p>
+        <h2>Blog</h2>
+        <div class="blog-grid" id="blog-list">
+          <noscript>
+            <article class="card blog-card blog-card-soon">
+              <div class="blog-card-body">
+                <h3>Coming Soon</h3>
+                <p>New technical articles and project write-ups are coming soon.</p>
+              </div>
+            </article>
+          </noscript>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <div class="wrap">
+        <p class="section-label">
+          <svg class="leaf" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.5 19.5C6 13 10 6.5 19.5 4.5c-2.2 6.2-6.4 11.2-15 15z" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M5 19c4.2-2.2 8-6.2 11.2-11.2" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/></svg>
+          Contact
+        </p>
+        <h2>Contact</h2>
+        <p class="lead">For entry-level roles and project conversations, reach Gayatri directly.</p>
+        <ul class="contact-grid">
+          <li class="card reveal">
+            <span class="eyebrow">Email</span>
+            <a href="mailto:gayatriimankar9799@gmail.com">gayatriimankar9799@gmail.com</a>
+          </li>
+          <li class="card reveal">
+            <span class="eyebrow">Phone</span>
+            <a href="tel:+918767019628">+91 8767019628</a>
+          </li>
+          <li class="card reveal">
+
+            <span class="eyebrow">LinkedIn</span>
+            <!-- TODO: Add Gayatri Mankar's real LinkedIn profile URL as the href on the link below. -->
+            <a class="contact-pending" href="https://www.linkedin.com/in/gayatri-mankar-4a9682296/">LinkedIn</a>
+          </li>
+          <li class="card reveal">
+            <span class="eyebrow">GitHub</span>
+            <a  class="contact-pending" href="https://github.com/gayatrimankar9799">GitHub</a>
+            
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Gayatri Mankar · Pune, Maharashtra, India</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+  <script src="js/blog.js" defer></script>
+</body>
+</html>
